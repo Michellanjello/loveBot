@@ -1,8 +1,9 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
+import os
 
 # ================ КОНФИГУРАЦИЯ ================
-TOKEN = "token"
+TOKEN = os.environ['BOT_TOKEN']
 
 # ================ FILE ID ИЗ TELEGRAM ================
 # СЮДА ВСТАВЛЯЙТЕ ВАШИ FILE ID (ТОЛЬКО 2 ЗНАЧЕНИЯ!)
